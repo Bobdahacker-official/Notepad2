@@ -1,0 +1,1585 @@
+501 FICTIONAL PROJECT COMPLETION REPLIES
+
+These examples are written in the voice of an assistant replying after a project is done. Project features and verification claims illustrate hypothetical outcomes.
+
+OPERATING SYSTEM AND GAMES
+
+1. kreativeOS
+The desktop now restores creative projects with their window layouts. I reopened a project after rolling back an update in a virtual machine.
+Unverified: Secure Boot, Wi-Fi and GPU acceleration on physical hardware.
+
+2. Blockyard, a Roblox-style platform
+I published a world with checkpoints and scoring, joined it from two browsers and restored an earlier version in the editor.
+Unverified: Crowded servers and moderation at public-launch scale.
+
+3. Ghost lap racer
+Your best lap now becomes a ghost opponent. I followed a saved ghost through a banked test track.
+Unverified: Replay alignment after track edits.
+
+4. Co-op lighthouse
+Each player controls a different mirror. Two clients completed the tutorial by directing the beam through the fog together.
+Unverified: Reconnect behavior while mirrors are moving.
+
+5. Island mail route
+Delivered parcels now change the next day's route. A rainy-day playthrough exercised the alternate dock.
+Unverified: Thirty-day economy balance.
+
+6. Rail yard puzzler
+The final switch can now be undone without rewinding the whole puzzle. I replayed a branching junction.
+Unverified: Custom boards with overlapping rails.
+
+7. Garden genetics game
+Crossed plants inherit visible patterns and colors. I grew a second generation from the starter seeds.
+Unverified: Long-term rarity distribution.
+
+8. Tiny planet builder
+Bridges follow the curve of the planet and connect to its road network. I walked across a completed loop.
+Unverified: Navigation on user-made miniature planets.
+
+9. Drum battle game
+The calibration screen now compensates for audio offset. A recorded tap sequence produced identical grades on replay.
+Unverified: Latency on wireless headphones.
+
+10. Quiet cave adventure
+Echo rings reveal nearby walls and fade with distance. I finished the introductory cave using visual cues alone.
+Unverified: Legibility under extreme display settings.
+
+11. Boat current simulator
+Buoys now drift with changing tides. I compared their positions against the chart at slack water.
+Unverified: Behavior in complex estuaries.
+
+12. Pinball table designer
+You can place gates and bumpers, then test the table without leaving the editor. I saved and reopened a custom layout.
+Unverified: Physics stability on unusually steep tables.
+
+13. Detective dialogue game
+Witnesses remember which evidence you showed them. I reached both endings of the missing-letter case.
+Unverified: Every ordering of optional interviews.
+
+14. Cat café sim
+Shy cats now retreat when the room gets noisy. I watched one return after the lunch crowd left.
+Unverified: Balance when the café reaches capacity.
+
+15. Paper glider course
+Air thermals lift gliders beyond the ridge. I completed the route using a low-speed launch.
+Unverified: Thermal readability for color-blind players.
+
+16. Museum night shift game
+Exhibits leave footprints when they move. I used overlapping tracks to identify the missing statue.
+Unverified: Difficulty with larger randomized galleries.
+
+17. Desert caravan game
+Water use now changes with load and route. A short detour to the oasis kept my test caravan supplied.
+Unverified: Balance across long campaigns.
+
+18. Space greenhouse sim
+Closing a leaking compartment preserves pressure in adjacent rooms. I tested the sequence with three connected rooms.
+Unverified: Large greenhouses with simultaneous failures.
+
+19. Train timetable game
+Passing loops now let opposing trains share a single track. My test schedule cleared both morning departures.
+Unverified: Hundreds of trains in fast-forward.
+
+20. Ice curling game
+Sweep input now changes stone travel. I ran the same release with and without sweeping and compared the endpoints.
+Unverified: Touch precision on small screens.
+
+21. Courtyard stealth puzzle
+Passing carts briefly block the guards’ view. I crossed the market using the cart route shown in the tutorial.
+Unverified: Alternate routes in procedural markets.
+
+22. Mountain rescue game
+The stretcher needs two players on steep trails. I carried a patient to the lower checkpoint in split screen.
+Unverified: Controller reconnect mid-carry.
+
+23. Pottery studio game
+The kiln now reflects uneven wall thickness. A thin test bowl cracked where intended during the sample firing.
+Unverified: Balance for free-form shapes.
+
+24. Duet platformer
+One player controls gravity while the other jumps. We cleared the bridge level with independent controls.
+Unverified: Online desynchronization when gravity flips.
+
+25. City bus driver
+Wheelchair boarding extends stop time and unfolds the ramp. I completed a route with an accessible stop.
+Unverified: Controller mapping on steering wheels.
+
+26. Warehouse robot puzzle
+The simulator pauses when two robots reserve the same aisle. I cleared the deadlock by changing one route.
+Unverified: Very large custom boards.
+
+27. Constellation storybook
+Linking stars now unlocks a spoken scene. I completed a story with sound muted and followed the captions.
+Unverified: Caption line breaks on narrow displays.
+
+28. Card drafting game
+You can inspect the discard history before picking a card. A replay showed the same draft order as the original match.
+Unverified: Balance across all rare combinations.
+
+29. Ski trail designer
+The preview marks uphill stretches before you publish. I corrected a flagged segment and skied the saved trail.
+Unverified: Edge behavior in imported elevation maps.
+
+30. Underwater photo game
+The album records species and depth for each shot. I identified the same fish from two different dives.
+Unverified: Visibility with low brightness.
+
+31. Festival organizer game
+Overlapping stages now split audiences by walking distance. I moved a headline act and watched the crowd redistribute.
+Unverified: Performance during multi-day festivals.
+
+32. Apartment sound puzzle
+Neighbors react to sound through shared walls. I solved the top-floor level by moving the speaker away from a connecting wall.
+Unverified: Spatial audio on mono devices.
+
+33. Tidal village builder
+Floating walkways rise with the tide and retain their connections. I crossed a test village at both tide extremes.
+Unverified: Waves on dense waterfront layouts.
+
+34. Kite fighting arcade
+The string meter responds to both pull and wind. I landed the tutorial kite using the keyboard alone.
+Unverified: Input timing with Bluetooth controllers.
+
+35. Lunch rush game
+Orders can now be grouped by cooking station. I cleared the lunch wave without losing a recorded order.
+Unverified: Late-game customer patience.
+
+36. Clockwork maze
+Rotating the central gear now updates all connected corridors. I escaped after solving the three-ring layout.
+Unverified: Reachability in generator output beyond sampled seeds.
+
+37. Courier bicycle game
+Packages shift the handling as you add weight. I compared laps with a full bag and an empty one.
+Unverified: Motion comfort on ultrawide screens.
+
+38. Co-op archaeology game
+One player sketches a dig while the other tags finds. Both records survived the test session and reopen.
+Unverified: Merge behavior when both edit one tag offline.
+
+39. Bakery recipe game
+Proofing changes with room temperature. I finished the winter challenge by moving dough beside the oven.
+Unverified: Balance with combinations of rare ingredients.
+
+40. Colour mixing puzzle
+The palette includes written pigment names and pattern cues. I cleared the sample board in grayscale.
+Unverified: Color-vision accessibility across the full campaign.
+
+41. Silent film editor game
+The audience reacts to the timing of intertitles. I recovered the score after extending a short title card.
+Unverified: Readability in translated challenges.
+
+42. Marble factory
+Splitters route alternating marbles into separate bins. I counted 100 test marbles without a missing delivery.
+Unverified: Frame rate in player factories with dense belts.
+
+43. Community choir game
+The guide vocals can be played separately for each part. I rehearsed one line and rejoined the combined piece.
+Unverified: Timing in live online rehearsals.
+
+44. Tram network manager
+Temporary turnbacks now keep the rest of a line running during repairs. I completed a simulated closure.
+Unverified: Passenger rerouting across very large networks.
+
+45. Puzzle postcard maker
+Custom puzzles preserve their hidden answer when exported. I opened a postcard on a second browser and solved it.
+Unverified: Sharing previews in messaging apps.
+
+46. Aquarium layout sim
+Territorial fish use shelter boundaries when choosing a swimming route. I observed the change after moving a rock.
+Unverified: Population behavior in mixed-species tanks.
+
+47. Forest tower defense
+The animals follow alternate paths as seasons change. I replayed the autumn map and checked the new crossing.
+Unverified: Difficulty on the highest setting.
+
+48. Telescope dome game
+The dome now rotates independently of the telescope. I followed the tutorial until the target cleared the opening.
+Unverified: Controller fine adjustment at high zoom.
+
+49. Stagehand simulator
+Queued lighting changes fire as dialogue moves past each cue. I completed a sample scene after pausing and resuming.
+Unverified: Timing when live input drops frames.
+
+50. Flying courier adventure
+Landing permits now unlock rooftop stops. I completed the tutorial route and checked that the deliveries persisted.
+Unverified: Flight controls on accessible joysticks.
+
+
+CREATIVE TOOLS
+
+51. I finished the video editor. The timeline relinks source footage after proxy editing.
+My export check covered captioned 1080p footage. HDR still needs a display test.
+
+52. The podcast editor now removes a marked pause across every microphone track.
+Listen through edits where two speakers overlap.
+
+53. Trim a voice memo and share a copy without replacing the original.
+The share sheet was exercised on Android only.
+
+54. Your animation app can hold a pose across several frames without duplicating drawings.
+Older files open, but their timing should be checked before export.
+
+55. The photo contact sheet now prints filenames under thumbnails.
+Printer margins vary. Preview a sheet before printing the entire set.
+
+56. I added side-by-side grading for matching footage from two cameras.
+I compared SDR output on one monitor. HDR needs separate review.
+
+57. The subtitle tool flags reading-speed spikes and lets you split a caption in place.
+Its timing check cannot judge whether the text preserves the speaker’s meaning.
+
+58. I finished the sheet music viewer’s hands-free page turning.
+Bluetooth pedals that send different key events may need remapping.
+
+59. You can now isolate an instrument in the practice mixer and loop a bar.
+I tested loops from a stereo recording. Source separation quality varies with the mix.
+
+60. The sample browser groups files by detected tempo and plays them in sync.
+Check detected tempo on rubato and odd-meter recordings.
+
+61. I finished the vinyl catalog with matrix-number search and pressing notes.
+A label match can still point to multiple pressings.
+
+62. The photo sorter now compares near-duplicates before you mark a keeper.
+Review suggestions before removing any originals.
+
+63. Color labels from your library show up in the image browser.
+Round-tripping edits with other catalog apps remains untested.
+
+64. I added paragraph styles to the zine editor and exported a folded booklet.
+Check the printer’s duplex direction with a single test sheet.
+
+65. The type specimen tool now lays out variable-axis comparisons by weight.
+Font fallback and axis support depend on the browser.
+
+66. I finished the vector editor’s path joining and checked a three-piece logo.
+Review stroke widths after opening exported SVGs in other editors.
+
+67. Your collage board saves linked assets alongside a portable project copy.
+Fonts referenced by the board still need to be installed separately.
+
+68. The stop-motion capture tool now overlays the previous frame when you line up a shot.
+USB camera controls were checked with one capture device.
+
+69. The audio recorder recovers the last complete segment after an interrupted recording.
+Audio between the last saved segment and the interruption may be lost.
+
+70. The mastering preview now matches perceived loudness across comparisons.
+Streaming services apply their own normalization rules.
+
+71. I added a cue list to the soundboard and ran a rehearsal in operator mode.
+Check output routing on the venue’s mixer before doors open.
+
+72. The design proofing page now anchors comments to the image region you clicked.
+Dragging in more than one revision at once is desktop-only in this build.
+
+73. The embroidery preview shows stitch order and marks long jumps.
+Inspect thread tension and backing on a swatch before stitching the final material.
+
+74. I finished the 3D viewer’s exploded view. Parts return to their saved positions afterward.
+Large assembly files can take noticeably longer to open.
+
+75. The rig builder can mirror a joint chain while preserving its names and limits.
+Check mirrored constraints before transferring poses from older characters.
+
+76. Your storyboard now exports panels with shot durations and dialogue notes.
+Preview the PDF before sending it to print.
+
+77. The motion graphics tool trims blank space from exported loops.
+Transparency was verified in PNG sequences. Video codec support varies.
+
+78. The clay glaze log now ties firing notes to test tiles and their photos.
+Glaze results may change with kiln loading and firing conditions.
+
+79. You can now separate narration from room tone in the audiobook editor.
+Agree on a noise floor with the publisher before processing the whole book.
+
+80. The rehearsal app queues scene changes by cue number and records skipped cues.
+Stage network failover still needs a full rehearsal.
+
+81. The palette organizer now exports swatches with their original color profiles.
+Check color on the target printer with a physical proof.
+
+82. The 360-degree tour editor supports hotspots between rooms. I walked the entire sample tour.
+Headset navigation was outside the test session.
+
+83. The recipe video maker creates ingredient cards from your shot list.
+Check quantities represented as fractions before publishing.
+
+84. I finished the puppet face picker and added keyboard shortcuts for expressions.
+The shortcut layout may need adjustment on non-US keyboards.
+
+85. The interview logger now tags quotes with the timestamp in the original recording.
+Edited audio can shift those timestamps if it replaces the original file.
+
+86. I added a page-flip preview to the comic editor and fixed reversed spreads.
+Right-to-left print imposition still needs a press proof.
+
+87. The film scanner queues repeated frames for review instead of silently dropping them.
+Inspect flagged frames if the scene intentionally stays still.
+
+88. The decoupage planner fits outlines to the paper size you select.
+Verify the scale on a printed ruler before cutting.
+
+89. The ceramic studio label tool pulls the piece ID and firing date onto each label.
+Check adhesive performance on dusty or glazed surfaces.
+
+90. Your pixel editor now wraps the canvas edges so you can paint a seamless tile.
+Test the tile in the game engine if it uses filtered sampling.
+
+91. The lyrics projection tool imports line breaks and remembers the last verse displayed.
+The projector test covered one resolution and aspect ratio.
+
+92. The brush designer now previews pressure curves on a single test stroke.
+Tablet drivers can apply their own pressure curve on top.
+
+93. I added an arrangement map to the synthesizer editor. Sections can be copied independently.
+Hardware preset sync was checked on one firmware version.
+
+94. The puppet stage app records trigger timing for each scene and can play the sequence back.
+Battery-powered controllers still need a full show-length test.
+
+95. The archive scanner now associates an envelope and its contents in one record.
+Review OCR against handwritten dates and addresses.
+
+96. You can assign texture sets to parts of the 3D model and toggle a preview material.
+The preview uses simplified lighting. Check the final renderer.
+
+97. I added a bleed preview to the poster designer and exported a sample at trim size.
+Confirm bleed dimensions with the print shop.
+
+98. The composing app converts keyboard input into note duration when you hold the pedal.
+Timing was checked with one MIDI interface.
+
+99. The screen recorder now skips notifications in the captured window when the operating system exposes that option.
+Review a test video before recording sensitive material.
+
+100. The voiceover script reader keeps scroll position when you pause a take.
+I checked a single monitor setup. External prompt displays still need a rehearsal.
+
+
+MAPS AND TRANSPORT
+
+101. Trail map now keeps downloaded contours visible in airplane mode.
+Carry a separate map if the downloaded area ends before your destination.
+
+102. The tide planner overlays the launch window around slack water.
+Use current harbor notices before leaving.
+
+103. I added step-free routes to the campus map.
+Confirm temporary elevator closures with campus staff.
+
+104. The bus arrival board distinguishes live positions from scheduled times.
+On routes with missing vehicle feeds, the clock shows the timetable.
+
+105. The bike route planner flags stretches marked unpaved.
+Surface records can lag behind recent construction.
+
+106. I added curb-cut photos to the neighborhood access guide.
+The photos reflect conditions on the day they were taken.
+
+107. Visitors can now download museum directions room by room.
+Indoor positioning was tested in one wing.
+
+108. The historical map lets you drag a divider across two survey years.
+Old surveys may disagree about shorelines and street positions.
+
+109. The trail stewardship form attaches photos to work orders even offline.
+Uploads wait until the device reconnects.
+
+110. I connected the switchbacks in the elevation profile to points on the map.
+Elevation is approximate where survey resolution is low.
+
+111. The ferry finder now includes vehicle height limits.
+Confirm clearance with the operator for modified vans.
+
+112. You can compare snowfall measurements across the watershed on one chart.
+Sensor outages create gaps in the series.
+
+113. The shared garden map reserves beds and shows who has a key.
+Assignments reflect organizer entries.
+
+114. The birding map hides precise locations for sensitive sightings.
+Review exports before distributing them outside the group.
+
+115. The parking lot finder now routes to the pedestrian exit.
+Opening hours still depend on each lot’s records.
+
+116. I added signed detours to the roadworks map.
+Emergency closures may appear first on street signs.
+
+117. The campus shuttle view remembers the last stop you pinned.
+The setting is stored in the current browser.
+
+118. The bus stop editor can merge duplicate stops after a preview.
+Review linked routes before accepting a merge.
+
+119. I finished the shaded walking routes and sampled one route at noon.
+Tree cover and shade vary by season and time of day.
+
+120. The campsite planner now shows whether a reserved pad fits your tent.
+Use posted rules to confirm occupancy and equipment limits.
+
+121. The library pickup map includes lockers and return chutes.
+Indoor directions have not been checked during building renovations.
+
+122. The photo walk app groups your pictures by the landmarks you visited.
+Location cues depend on the photo metadata.
+
+123. The public art guide now plays the audio at each sculpture.
+Download the tour ahead of time for neighborhoods with poor coverage.
+
+124. I added a surface-water layer to the flood history map.
+Historical extent can help with comparison. Follow current emergency guidance for decisions.
+
+125. The neighborhood produce map tracks collection times and accepted items.
+Donation hours can change without notice.
+
+126. The field recorder lets you pin a sound clip to a place on a map.
+GPS accuracy drops near tall buildings and heavy tree cover.
+
+127. The urban tree tracker highlights assessments that are overdue.
+Tree condition still requires a site inspection.
+
+128. The station transfer planner includes routes between platforms.
+Verify service changes and elevator notices on departure day.
+
+129. I added a low-gradient option to the wheelchair route planner.
+Try a familiar route first to judge whether its slope data matches your needs.
+
+130. The lake depth viewer follows your pointer with a contour reading.
+Use current navigation charts and local markers on the water.
+
+131. The accessible restroom map now lists the door width when measured.
+Records without measurements leave the width blank.
+
+132. The campus tour keeps a transcript beside each audio stop.
+Audio and captions were checked in English.
+
+133. The scenic railway planner shows which side faces the valley.
+Seat assignments depend on the operator and train orientation.
+
+134. Your photo atlas can export chapter maps with numbered markers.
+I checked PDF export at letter size.
+
+135. The snowplow dashboard distinguishes assigned streets from completed passes.
+The display depends on incoming vehicle reports.
+
+136. The village flood log accepts photos and time of observation with each report.
+Entries are resident observations and may contain inaccuracies.
+
+137. The lost-and-found map rounds locations to the block before posting.
+Remove contact details from item photos before uploading.
+
+138. I added alerts for bridge openings to the commuter board.
+Treat timing as an estimate if the operator feed is delayed.
+
+139. The road trip planner now inserts charging stops based on your target arrival range.
+Weather, speed and availability can change the actual range.
+
+140. The trail log exports visits by watershed and month.
+Unnamed routes fall back to their recorded GPS coordinates.
+
+141. The orchard harvest map records which rows crews completed.
+The planner only updates from crew reports.
+
+142. The wind map animates the forecast with time controls.
+Conditions between forecast points can differ from the animation.
+
+143. I made the local-history route printable as a foldout.
+Check opening times before counting on an indoor stop.
+
+144. The pedestrian crossing inventory now groups audits by intersection.
+Use field observations to verify signal timing.
+
+145. The sand dune survey app overlays the previous transect as you record a new one.
+Compare measurements from surveys that used compatible datums.
+
+146. The grocery route app builds an itinerary around market opening hours.
+Holiday hours still need manual confirmation.
+
+147. The campsite check-in form saves vehicle details for the active reservation.
+Shared devices should sign out between bookings.
+
+148. I added bus detour announcements to the kiosk display.
+The test covered one transit provider’s alert format.
+
+149. The water fountain map marks the last reported working date.
+Pack enough water for the whole route.
+
+150. I updated the neighborhood walk planner to favor streets with sidewalks.
+Sidewalk records don’t capture every obstruction.
+
+
+OPERATIONS AND EVENTS
+
+151. The reservation queue now offers cancellations to the next eligible guest.
+Automatic invitations are disabled until an organizer enables them.
+
+152. I added pickup windows to the bakery storefront.
+Orders already placed keep their original times.
+
+153. The school library ledger flags books listed under two barcode numbers.
+Review matches against the physical copies before merging records.
+
+154. Your community fridge tracker now estimates how quickly each shelf clears.
+Volunteers still enter counts by hand.
+
+155. The volunteer scheduler keeps a shift when its lead changes.
+I exercised reassignment with two sample coordinators.
+
+156. I finished the tool library’s checkout and renewal screens.
+Existing paper loans need to be entered before reminders are enabled.
+
+157. The tailoring order book pairs fitting notes with garment measurements.
+Restrict measurement access to staff who need it.
+
+158. The repair shop can now quote alternate parts on one ticket.
+Stock shown in a quote is reserved only once the order is confirmed.
+
+159. The line management kiosk calls the next party and repeats missed numbers once.
+The speaker level needs an on-site check.
+
+160. I built a lost-item register with a separate claim verification step.
+Staff still need to verify ownership before releasing property.
+
+161. The farmers market organizer can assign stall power needs on the layout.
+Check electrical capacity with the venue.
+
+162. The classroom sign-out screen tracks return times and borrowed equipment.
+The pilot used mock student records.
+
+163. The dog daycare calendar groups play sessions by size and temperament notes.
+Staff make final grouping decisions in person.
+
+164. I finished the rehearsal room scheduler with recurring bookings and cleanup buffers.
+Series created before the update keep their existing buffer.
+
+165. The donation receipt tool separates donated goods from cash gifts in its export.
+Have the receipt language reviewed for your jurisdiction.
+
+166. Your workshop enrollment form now handles sibling registration in one submission.
+Consent and emergency details are captured separately per attendee.
+
+167. The cafe tablet can split a table by item and recombine unpaid items.
+I checked the split using a test payment account.
+
+168. Monthly club dues now show a statement with adjustments and payments.
+Bank reconciliation still requires the treasurer’s review.
+
+169. The sports league register cancels a fixture without erasing prior scores.
+Standings rules for abandoned games can require a manual ruling.
+
+170. The greenhouse watering rota groups tasks by bench and species.
+Follow staff instructions for new plantings.
+
+171. I added a catering estimate that converts serving size to tray counts.
+Verify recipe yields before placing a large order.
+
+172. You can scan deliveries into separate receiving bins at the warehouse desk.
+Barcode label durability was tested indoors only.
+
+173. The school trip planner now prints attendance and return counts per bus.
+Have a second adult independently check physical headcounts.
+
+174. The vendor portal accepts invoices with separate freight lines.
+Approval and payment remain distinct steps.
+
+175. The appliance repair log links return visits to the original work order.
+Photos from older jobs need manual import.
+
+176. Late checkout requests now appear next to the room cleaning schedule.
+Front desk staff still approve the requests.
+
+177. The rehearsal dinner planner flags dish conflicts against guest notes.
+Confirm ingredient lists and cross-contact with the caterer.
+
+178. I finished the packet assembly checklist with batch labels.
+The scanner test covered clean labels.
+
+179. The pickup counter screen can show initials instead of full names.
+Choose a display policy that suits your venue.
+
+180. The equipment booking app blocks overlapping reservations with setup time included.
+Administrators can still override time windows.
+
+181. Houseplant adoption cards now include verified care notes and a pickup code.
+Care needs may change after the plant is moved.
+
+182. You can select jacket sizes per person in the uniform order form.
+Compare measurements against the supplier’s current chart.
+
+183. The venue inquiry form now sends an editable estimate to staff.
+The estimate excludes fees that staff add after a site review.
+
+184. The subscription box dashboard previews substitutions for unavailable products.
+Review substitutions for allergens before shipping.
+
+185. I added batch statuses to the key cutting queue.
+Complete a physical fit check before handing over a key.
+
+186. The cleaning checklist records separate signoff for shared equipment.
+This records completion reports. It does not measure cleaning quality.
+
+187. The sewing class roster now supports attendees switching sessions.
+Switches become final once the organizer confirms an open seat.
+
+188. I finished the seed swap inventory with quantities by variety.
+Verify packet labels before distributing seeds.
+
+189. The gallery loan calendar overlaps shipping lead times with exhibition dates.
+Dates outside the local carrier calendar need manual entry.
+
+190. Returns now print a per-item disposition in the stockroom.
+Audit the first batch against your return policy.
+
+191. The conference app lets speakers upload alternatives for inaccessible handouts.
+Attendees can view files once staff approve the upload.
+
+192. The laundry room queue now pauses slots for machines marked out of service.
+Time estimates assume the listed cycle duration.
+
+193. The mobile pet grooming itinerary groups visits by neighborhood and vehicle capacity.
+Arrival messages use a window because stop duration can vary.
+
+194. The workshop cash ledger records deposits separately from completed sales.
+Review accounting categories with whoever reconciles your books.
+
+195. The potluck board groups dishes by ingredient declaration.
+Guest entries are self-reported.
+
+196. The ski club gear locker now tracks binding adjustments separately from checkout.
+Have a qualified technician make or verify the adjustment.
+
+197. The poster distribution planner counts unfilled pickup locations on its map.
+Store hours should be confirmed before delivery.
+
+198. The visitor desk app can mark borrowed badges as returned without searching by name.
+Review retention settings before collecting visitor details.
+
+199. The trivia organizer can resolve tied rounds without re-entering scores.
+Custom tie-break formats need an organizer decision.
+
+200. The rehearsal attendance view can now export a record by production.
+A check-in is an attendance record, not a payroll timesheet.
+
+
+EDUCATION
+
+201. The fractions tutor lets students compare shaded bars before adding unlike denominators.
+Teacher feedback on the new lesson is still pending.
+
+202. I added adjustable playback to the pronunciation lab.
+The distortion correction was checked with recorded speech in one language.
+
+203. The handwriting practice page shows stroke direction as you draw.
+Pen pressure depends on the tablet and browser.
+
+204. The geography quiz now accepts region names with or without accents.
+Review alternate place names before assigning high-stakes quizzes.
+
+205. The astronomy lesson simulates a transit from two planetary viewpoints.
+Distances and body sizes can use different scales in the animation.
+
+206. You can save the bead arrangement in the place-value lab and reopen it later.
+Shared devices use the same local save until you switch profiles.
+
+207. The physics graph traces velocity as you drag an object.
+The model assumes the forces listed on the activity card.
+
+208. Our debate timer now keeps the floor clock separate from prep time.
+Check the local tournament’s time limits.
+
+209. The reading app syncs highlighting to the current narration sentence.
+Highlight timing is based on the recorded edition.
+
+210. The phonics practice module records optional student playback locally.
+Obtain any required consent before enabling recordings.
+
+211. The flashcard deck shows examples of words used in context.
+Some regional meanings may require additional cards.
+
+212. The ecology lesson lets students vary available food before comparing population graphs.
+The simulated populations illustrate the model rather than predict a real ecosystem.
+
+213. The teacher dashboard groups incomplete work by skill objective.
+Check the rubric if you use the results for grades.
+
+214. The story planner now stores character relationships beside scene notes.
+Duplicated characters keep separate relationship records.
+
+215. I connected the electricity lab’s schematic view to its virtual meter.
+Readings assume ideal components unless the activity specifies a tolerance.
+
+216. The accessibility exercise includes a keyboard-only path through each challenge.
+The first pass covered desktop browser navigation.
+
+217. The learning portal remembers lesson progress after a disconnected session.
+Cross-device progress waits for a successful sync.
+
+218. The vocabulary game accepts dictation through the browser where supported.
+Use keyboard input when speech recognition is unavailable.
+
+219. The digital microscope activity now lets students measure a calibration slide.
+Measurement is valid only at the magnification selected during calibration.
+
+220. The oral history assignment template includes review and release steps.
+Recording permissions depend on the institution and interviewee.
+
+221. The robotics classroom sandbox now traces the vehicle’s path on a grid.
+Motion assumes a level surface without wheel slip.
+
+222. The teacher’s debate annotations remain attached to the current speaker in playback.
+Verify names if participants swap seats.
+
+223. I finished the drawing workbook with optional guides for perspective lines.
+Printed exercise scale depends on the page settings.
+
+224. The language exchange board matches people by overlapping session times.
+Participants still need to agree on their meeting arrangements.
+
+225. The screen-reader primer has practice with headings, landmarks and links.
+Key commands differ across reader and browser combinations.
+
+226. The poetry exercise now marks stresses separately from line breaks.
+Automated hints may miss deliberate shifts in delivery.
+
+227. The chemistry classroom visualizer compares the volumes of ideal gases.
+The activity is a schematic simulation and assumes ideal behavior.
+
+228. The history timeline now supports approximate dates without forcing a year.
+Date ranges show uncertainty from the source material.
+
+229. The sign language flashcards loop each demonstration and allow slower playback.
+Review signs with a fluent signer for your target region.
+
+230. Students can now check their own submissions against the rubric before turning them in.
+Self-assessments stay separate from final marks.
+
+231. The music theory trainer can play each chord tone in isolation.
+Tuning defaults to equal temperament.
+
+232. I added high-contrast symbols to the pattern recognition activity.
+I checked contrast in the default theme.
+
+233. The attendance form groups late arrivals by session rather than overwriting the day.
+Review exceptions before exporting official records.
+
+234. The geometry sandbox labels which measurements are fixed during dragging.
+Displayed decimals are rounded.
+
+235. The classroom projector preview now crops browser chrome before showing a slide.
+Try the projector’s actual output with a test slide.
+
+236. The field trip lesson packs its worksheet and reference photos for offline use.
+External links still require a connection.
+
+237. The spelling game offers a second listen without resetting the question.
+I tested the included English recordings.
+
+238. The visual schedule includes a transition timer between activities.
+It follows the schedule as entered and supports teacher overrides.
+
+239. The collaborative whiteboard now recovers unsent sticky notes after a reload.
+A device reset can still clear local recovery data.
+
+240. The diagram library exports descriptions along with each figure.
+Alt text suggestions should be checked for the teaching context.
+
+241. The climate lesson toggles baseline periods on the anomaly chart.
+Differences between sources may reflect methods as well as conditions.
+
+242. I finished the inscription transcription practice with a comparison overlay.
+The sample key includes one scholarly reading.
+
+243. The knowledge check now explains why each incorrect answer was tempting.
+The explanations cover the included question bank.
+
+244. The citation practice page distinguishes quote notes from paraphrase notes.
+Check the style rules required by your course.
+
+245. The reading progress chart shows confidence separately from quiz score.
+The confidence rating is self-reported.
+
+246. The mock interview tool queues follow-up prompts from a rubric.
+Score suggestions are coaching aids.
+
+247. I added a piano roll to the music composition lesson.
+Exports were checked with one MIDI player.
+
+248. Students can explore how the same equation looks on linear and logarithmic axes.
+Zero and negative values follow the chart’s stated log-scale limits.
+
+249. The test review tool groups wrong answers by the original task objective.
+I verified mapping against the supplied sample assessment.
+
+250. The language listening lab now downloads audio packs by unit.
+Audio from linked third-party sources remains streaming only.
+
+
+DESKTOP UTILITIES
+
+251. Files copied by the backup app now get compared against their restored checksums.
+Do a trial restore with the actual destination disk.
+
+252. The settings migration keeps your window shortcuts across versions.
+Bindings that conflict with system shortcuts may need manual review.
+
+253. I added a startup profile for low-memory machines.
+Performance was measured with a fresh profile on one desktop.
+
+254. Your search index now skips folders you mark private.
+Existing indexes need a rebuild to remove entries already collected.
+
+255. The disk usage viewer groups hard links without counting their bytes twice.
+Network storage reports may use different accounting.
+
+256. The clipboard history tool pauses capture when you switch to a marked app.
+Verify how your password manager reports its windows before relying on the pause.
+
+257. The file browser shows transfer progress per folder and can retry failed files.
+Cross-device metadata preservation was checked on one filesystem pair.
+
+258. The configuration preview now shows environment overrides before you apply them.
+Values provided only at runtime may differ from the preview.
+
+259. I finished the image batch renamer with a collision preview.
+Approve the preview before renaming files used by other projects.
+
+260. The font manager lets you activate a set temporarily for the current session.
+Long-running design apps may need a restart to discover new fonts.
+
+261. I added a safe eject reminder to the external drive panel.
+Wait for the operating system to confirm it is safe to unplug.
+
+262. The monitor layout tool restores saved arrangements when displays reconnect.
+Display identity can change when routed through a different dock.
+
+263. Packages now appear with their installed version and available update.
+Older third-party sources may omit update information.
+
+264. The sync inspector shows the two edited copies before you resolve a conflict.
+Some binary formats still require a manual choice.
+
+265. I finished a local task launcher that logs elapsed time per run.
+The prototype used one workstation and no background service.
+
+266. The repair console exports a summary of the system settings you select.
+Inspect the report for private details before sharing.
+
+267. The application switcher can group windows by project tags.
+Apps that do not expose window titles may need manual tags.
+
+268. The screenshot organizer stores the capture region with each image.
+Coordinates may shift after changing display scale.
+
+269. I added text recognition to the local PDF finder.
+Handwriting and tilted scans can produce errors.
+
+270. The notebook export keeps attachments together with the HTML pages.
+Browser-only widgets are represented by static previews.
+
+271. The input mapper now saves a separate profile for each plugged-in controller.
+Devices that advertise the same identity may share a profile.
+
+272. Your text editor recovers edits from a local journal after abrupt closure.
+I checked crash recovery with the sample files.
+
+273. The command history viewer lets you bookmark entries by project.
+Treat exported history as sensitive because commands can contain paths and arguments.
+
+274. The archive extractor shows the expected disk usage before unpacking.
+The estimate depends on the archive metadata.
+
+275. I finished the installer’s disk selection preview and checked the confirm screen in a VM.
+Physical disk layouts still need validation before real installs.
+
+276. The dashboard now tracks battery drain since the last charge.
+Incomplete device telemetry can make the trend noisy.
+
+277. The local model manager shows the memory used by each loaded model.
+Peak use can increase with longer inputs.
+
+278. Your profile exporter can leave machine-specific paths out of the bundle.
+Review exported presets before sending them to another workstation.
+
+279. The log viewer adds a bookmark at the time a diagnostic run starts.
+Timestamps across machines require synchronized clocks.
+
+280. I updated the file comparison window to align wrapped lines.
+Alignment is visual. Exported diffs still use original line endings.
+
+281. The update screen now stages its download before asking for a restart.
+Service interruptions during installation still require testing.
+
+282. The app launcher recognizes aliases you define for commands and files.
+Alias changes are scoped to the current account.
+
+283. I finished a USB device inventory with connect and disconnect history.
+Serial numbers can be missing on inexpensive devices.
+
+284. The network usage panel distinguishes foreground transfers from background updates when reported by the OS.
+Process attribution can remain unknown for shared system activity.
+
+285. The workspace lock turns off external preview screens when activated.
+Check behavior with your specific docking station.
+
+286. The print queue can hold a job before sending all pages to the printer.
+Printer-owned spooling can behave differently once delivery starts.
+
+287. I added a cold-start metric to the desktop diagnostics view.
+Compare figures from runs on similar hardware and startup settings.
+
+288. The calculator history preserves units alongside numeric results.
+Custom unit definitions are kept in the local profile.
+
+289. Your screen magnifier now follows the text caret in supported editors.
+Caret location support varies by application.
+
+290. The system search can pin a commonly used result to the top.
+Pins may need updating after an app is renamed.
+
+291. I added a capacity forecast to the file server dashboard.
+The estimate assumes recent growth stays roughly steady.
+
+292. The audio device panel remembers the chosen mic per project.
+Operating system permissions still control whether recording can start.
+
+293. Your reminder tool can queue alerts through sleep and show overdue items at wakeup.
+A full shutdown may delay alerts until the next sign-in.
+
+294. The PDF assembler now lets you rotate a page between two reorder operations.
+Check embedded forms before replacing an editable original.
+
+295. The screen sharing chooser previews a single window before starting a session.
+Some system dialogs can appear differently on the recipient’s display.
+
+296. I finished the asset checksum catalog and compared two snapshots after a file move.
+A matching checksum covers bytes and says nothing about the asset’s license.
+
+297. The app settings comparison can copy one section from another profile.
+Paths and linked devices may need reselecting.
+
+298. The text expander stores separate snippets per language.
+Check abbreviations that overlap with frequently typed words.
+
+299. The home dashboard reopens your last workspace after login when enabled.
+Automatic reopen was exercised with three desktop apps.
+
+300. The file recovery browser now shows deleted folder paths next to restored copies.
+Recovery depends on which snapshots were retained.
+
+
+ARCHIVES AND CULTURE
+
+301. The oral history catalog links recordings to transcript excerpts and release terms.
+Check the narrator’s release before making an excerpt public.
+
+302. I finished the museum accession workflow. Every move now leaves a location record.
+The import was checked against a sample collection.
+
+303. The family album groups scanned negatives by roll and lets you label unknown dates.
+Sorting uses the order you entered, which may differ from shooting order.
+
+304. The letter archive now searches handwritten transcriptions alongside scanned images.
+Names rendered by OCR need a pass against the source.
+
+305. You can map a vanished street using its former name in the local archive.
+Boundary changes make some matches approximate.
+
+306. The film festival index tracks multiple cuts under the same production.
+Runtime differences can reflect restoration choices.
+
+307. The archive reading room can reserve boxes for next-day retrieval.
+Staff will confirm access restrictions after receiving the request.
+
+308. I added citation exports to the newspaper clipping database.
+Missing bylines and page numbers remain blank.
+
+309. The sound archive player lets you compare original and restored recordings.
+The preview compresses audio for playback.
+
+310. The cabinet inventory now links loose labels to suspected specimens for review.
+Those links remain provisional until a curator confirms them.
+
+311. Transcripts can now carry speaker changes and overlapping speech markers.
+Auto-assigned speakers still need human review.
+
+312. The community cookbook archive accepts regional names for the same recipe.
+Contributors’ historical claims are shown as submitted.
+
+313. I finished the photo exhibit’s consent and expiration tracking for portraits.
+Staff should recheck older forms before renewal.
+
+314. The costume archive now ties fabric samples to a production and storage rack.
+Color on scanned swatches can differ from the original fabric.
+
+315. Readers can browse the map collection by printing edition.
+Scans of fragile folds may have incomplete edges.
+
+316. The herbarium browser zooms into label details without losing the specimen view.
+Specimen records must be verified before scientific reuse.
+
+317. The school yearbook index keeps class year separate from scan date.
+A missing opt-in record keeps an entry out of the public view.
+
+318. I built the workshop oral-recording kiosk to queue uploads for later review.
+The kiosk’s cached copies need routine deletion after intake.
+
+319. The catalog randomizer surfaces a rotating selection from cleared items.
+Image rights checks follow the metadata already in the catalog.
+
+320. The gallery wall labels can export a large-print version.
+Check the physical labels under gallery lighting.
+
+321. The book restoration log records detached pieces and where they’re stored.
+The log supports documentation. Treatment decisions remain with the conservator.
+
+322. I fixed the archive PDF links so pages open at the indexed folio.
+Physical folio numbering may skip or repeat pages.
+
+323. The recipe notebook now allows dates like “winter 1978” in entry metadata.
+Date filters use the full stated range.
+
+324. The record catalog preserves side A and side B track order during import.
+Multi-disc sets should be checked in the preview.
+
+325. Downtown history pages can now embed a then-and-now slider.
+Viewpoint differences can make buildings appear to shift.
+
+326. The immigration records viewer keeps alternate surname spellings together.
+A name match alone cannot confirm identity.
+
+327. I connected the museum audio guide to an offline entrance code.
+Visitors have to fetch the package once before disconnecting.
+
+328. The manuscript tool compares two editorial transcriptions in parallel.
+The comparison highlights wording differences without adjudicating them.
+
+329. The home movie index stores color, duration and where the reel is kept.
+Length estimates can differ if a projector ran at another speed.
+
+330. The textile pattern archive saves stitch charts together with finished samples.
+Gauge may change with yarn and tension.
+
+331. I finished the tabletop exhibit planner with scaled object footprints.
+Check actual dimensions at installation.
+
+332. Labor records now export summaries by shift and workshop.
+Historical role names can vary across original ledgers.
+
+333. The sound walk catalog now moves pronunciation notes with a shared stop.
+Language pronunciation should be reviewed by a local speaker.
+
+334. The community mural archive shows the date of each repaint as a separate layer.
+Older dates are approximate where supplied by memory.
+
+335. The magazine browser keeps advertisements alongside the numbered pages.
+OCR search results can omit decorative lettering.
+
+336. I finished the church register’s transcription comparison view.
+Entries can contain historical abbreviations that require specialist interpretation.
+
+337. The catalog export includes a field for publicly displayable contributor names.
+Confirm privacy settings before exporting the public file.
+
+338. I added image comparison to the painting condition log.
+Lighting differences can imitate changes in surface appearance.
+
+339. The theater program archive groups touring dates under one production.
+Guest performers may still need manual credits.
+
+340. The artifact loan sheet lists packing orientation from the latest condition report.
+Confirm the plan with the person packing the object.
+
+341. Digitized maps now record blank borders separately from the measured sheet area.
+Image dimensions cannot substitute for a scale reference.
+
+342. The hometown memory site lets contributors revise the recorded decade of a story.
+Personal accounts can disagree about timing.
+
+343. The garden archive now tracks plantings by dated bed plan.
+Missing seasons appear as gaps rather than inferred plantings.
+
+344. The museum donor log connects gifts to acknowledgment letters and accession numbers.
+Check donor privacy and restrictions before publishing names.
+
+345. I added rack-level pointers to the textile storage search.
+Location data reflects the most recent recorded move.
+
+346. The radio archive can jump to a chapter on a long program.
+Cue points were checked with the remastered recording only.
+
+347. The image credit builder assembles the requested line if a photo has one recorded.
+Always confirm credit requirements with the image rights holder.
+
+348. I finished a preview that shows the same exhibit label in four languages.
+Native-speaker proofreading is still due.
+
+349. The town council archive indexes motions separately from meeting minutes.
+Only approved records should be cited as official.
+
+350. The collection viewer can group associated fragments into a single display card.
+An association in the display may reflect a working hypothesis.
+
+
+HOME AND ENVIRONMENT
+
+351. The greenhouse dashboard now charts temperatures against vent position.
+Sensor placement can make adjacent benches read differently.
+
+352. I added a monthly solar production comparison to the home energy report.
+Missing inverter readings are shown as gaps.
+
+353. The irrigation planner groups beds by valve and measured flow.
+Watch a full cycle before leaving a new schedule unattended.
+
+354. The rain barrel gauge now estimates collection from roof area and local rainfall.
+Overflow and gutter losses reduce the actual amount.
+
+355. Compost batch records can now mark when a pile was turned.
+Readings are only as representative as the sampling locations.
+
+356. The home energy board marks the cost change when your rate tier switches.
+Check the rate schedule against your utility bill.
+
+357. I finished the garden seed calendar with indoor and outdoor sowing dates.
+Actual planting depends on your local frost and soil conditions.
+
+358. The coop door log now shows the latest position signal from the sensor.
+Check the door manually after a power interruption.
+
+359. The seedling timer can stagger lamp start times by shelf.
+The schedule was checked with one compatible controller.
+
+360. The plant care journal now displays a week of soil readings beside each watering log.
+Calibrate moisture sensors for the potting mix you use.
+
+361. I added mowing zones to the yard maintenance schedule.
+Equipment operation and site checks remain manual.
+
+362. The bird feeder counter summarizes visits by hour from its photo captures.
+Images may include repeat visits by the same bird.
+
+363. The aquarium log marks water changes next to temperature readings.
+Confirm test readings before changing the tank’s chemistry.
+
+364. The orchard frost board sends alerts for the low-temperature threshold you enter.
+Local frost can vary between the station and the orchard.
+
+365. Your utility comparison can now account for seasonal demand charges.
+Validate the comparison against a full billing cycle.
+
+366. I added a panel orientation preview to the solar layout sketch.
+A site survey is still needed for shade and mounting decisions.
+
+367. The plant identification journal stores your tentative label and expert confirmation separately.
+App suggestions can resemble the wrong species.
+
+368. The weather station view highlights extreme jumps in wind speed for review.
+Inspect the sensor before treating an outlier as faulty.
+
+369. The cistern dashboard can estimate refill date based on recent use.
+The date will move if demand changes.
+
+370. The vineyard map now compares canopy photos taken from the same row marker.
+Image lighting affects comparisons.
+
+371. I finished the heating schedule exception for school holidays.
+Confirm dates for your own school calendar.
+
+372. The pond level logger now keeps manual ruler readings beside sensor measurements.
+Check both if a reading changes suddenly.
+
+373. The kitchen scrap tracker summarizes what went into each collection bin.
+The app follows rules entered by the organizer. Local acceptance varies.
+
+374. The mushroom observation journal saves cap photos alongside substrate notes.
+The journal cannot establish whether a mushroom is edible.
+
+375. You can now compare weekly fridge temperature traces by shelf.
+Probe readings may differ from food temperature.
+
+376. The fence repair checklist now attaches a location photo to each section.
+Confirm property boundaries before moving posts.
+
+377. The seed inventory prints labels with harvest year and packet count.
+Germination still needs a sample test.
+
+378. I added a weekend override to the lighting calendar.
+Overrides take effect only once the controller receives them.
+
+379. The wildlife camera sorter separates daytime clips from infrared captures.
+The classifier can miss animals at the edge of the frame.
+
+380. The snowmelt chart plots daily water equivalent against the previous season.
+Compare stations with similar exposure and measurement methods.
+
+381. The house maintenance planner records filter dimensions by device.
+Confirm the model number before reordering.
+
+382. The room humidity board can chart how readings change when windows open.
+Correlation in the chart does not establish the cause of a change.
+
+383. I built a rain garden worksheet that sums surface contribution by area.
+Confirm soil infiltration on site before using it for sizing.
+
+384. The harvest tracker sums crates and partial crates separately.
+Weigh the actual harvest when precise totals are required.
+
+385. The shade cloth planner shows placement at different sun angles.
+It omits shading from structures absent from the site model.
+
+386. The street noise notebook can compare your recordings by location.
+Phone microphones can apply different gain levels.
+
+387. The indoor air dashboard now labels the calibration date of each meter.
+Readings depend on sensor type and placement.
+
+388. The freezer inventory keeps an opening date and best-before date separately.
+Assess food using current food safety guidance.
+
+389. The small wind turbine viewer compares estimated yield at different heights.
+The estimate depends on the wind data you supply.
+
+390. I added produce weights to the school garden dashboard.
+Totals exclude unweighed classroom samples.
+
+391. The lake ice journal accepts depth, conditions and a timestamp with each report.
+Use local authority guidance for access decisions.
+
+392. The reservoir viewer adds a reference line for the normal operating level.
+Operational decisions require the current operator data.
+
+393. The shop ventilation log now overlays fan status on pressure readings.
+Check actual airflow with a qualified technician.
+
+394. The worm bin journal stores multiple bins and their feeding dates.
+Temperature guidance varies by species.
+
+395. Your laundry dashboard calculates the energy used per recorded load.
+Plug meters may omit energy use by equipment on other circuits.
+
+396. I finished the leaf-litter survey’s quadrat photo export.
+Review scale markers before comparing different sites.
+
+397. The dorm energy challenge dashboard adjusts comparisons for enrollment headcount.
+It cannot account for every change in occupancy.
+
+398. The hay inventory now tracks bales by barn bay and estimated weight.
+Weigh a sample if the estimate drives purchasing.
+
+399. I added frost blankets to the garden task calendar as reusable equipment.
+Availability depends on recorded returns.
+
+400. The tree watering checklist now distinguishes newly planted trees from established ones.
+Confirm the watering plan against local conditions.
+
+
+PRODUCTIVITY
+
+401. The meeting notes app finds decisions that still need an owner.
+Automatic suggestions should be approved by whoever ran the meeting.
+
+402. I finished a calendar view that overlays availability in two time zones.
+I tested the spring clock change in the included zones.
+
+403. The shared spreadsheet now previews a bulk edit before applying it.
+Formula dependencies outside the preview range can still recalculate.
+
+404. You can compare two grant budgets by funder and expense category.
+Confirm the reporting rules for the funding round.
+
+405. The journal app restores drafts after the browser restarts.
+Private browsing may discard recovery data.
+
+406. The household split calculator tracks partial reimbursements against the original expense.
+Payment and settlement are recorded manually.
+
+407. The grocery list sorts by the layout of whichever shop you choose.
+A new store needs its aisle order entered.
+
+408. I added meal plan leftovers to the following day’s shopping estimate.
+Use your actual portions when you adjust the list.
+
+409. The writing timer now pauses during application switching if you enable it.
+Background focus tracking varies by operating system.
+
+410. I finished the contract index with reminders for renewal windows.
+Check dates against the signed agreement before relying on a reminder.
+
+411. The portfolio tracker groups work samples by the permission to redistribute them.
+Check permission records before sharing the portfolio.
+
+412. The shared office checklist accepts recurring tasks with exceptions for closed weeks.
+A new holiday calendar needs a one-time setup.
+
+413. The task board now shows a blocked card beside its dependency.
+A cycle requires someone to resolve the underlying dependencies.
+
+414. I added invoice line attachments to the consulting workspace.
+Review the PDF export for material you want to keep internal.
+
+415. The recurring donation dashboard shows monthly changes without mixing currencies.
+Cross-currency comparisons use the configured conversion date.
+
+416. Your trip packing list can separate shared gear from personal items.
+Weight estimates are based on the saved item records.
+
+417. The transcription inbox lets you assign labels across multiple interviews.
+Check automatic language detection on multilingual recordings.
+
+418. The meeting room tablet now shows the next free time after a booking.
+Unreported walk-ins will not be represented.
+
+419. The office wiki can now show which version of a page someone approved.
+A newer edit needs its own review.
+
+420. I finished the fund-raising tracker with restricted and unrestricted gift totals.
+Review restrictions against the gift agreement.
+
+421. The balance reminder can send monthly personal summaries at your local time.
+Notifications are off until each person opts in.
+
+422. The document binder keeps the front page fixed when you reorder the remainder.
+Bookmarks from imported documents should be checked after assembly.
+
+423. The checklist app can require a comment when someone skips an item.
+It records the reason entered by the person completing the list.
+
+424. I added shift handoff notes alongside outstanding tasks.
+Keep confidential material in the approved record system.
+
+425. The neighborhood exchange lets you claim an offered item and release it if plans change.
+Participants arrange pickup directly.
+
+426. The budget worksheet can identify unusually large one-off charges.
+Classification depends on how you tag the transaction.
+
+427. I finished the monthly planner’s comparison between scheduled and actual hours.
+Time logs without a project appear in a separate subtotal.
+
+428. The job application tracker can save the posting text with each submission.
+Links to archived postings may eventually expire.
+
+429. The event badge maker sizes long names without changing the badge width.
+Print a sheet at actual size before running the stack.
+
+430. I added an export for messages approved for publication by the project team.
+Approval status comes from the reviewer’s selection.
+
+431. The receipt scanner now pairs two photos of the same receipt before totaling.
+Spot-check OCR on faint thermal paper.
+
+432. Your bookmarks can now be filtered by last successful visit.
+A failed health check can also reflect a temporary access restriction.
+
+433. The house move planner assigns each box a destination room and unpacking priority.
+Inspect labels if the room plan changes after packing.
+
+434. The reference request form tracks when a referee opened the invitation.
+Opening the link does not guarantee completion.
+
+435. I finished the personal reading queue with separate lists for borrowed books.
+The due date comes from whichever source you entered.
+
+436. The board pack builder carries appendices into the numbered PDF index.
+Check external document permissions before circulation.
+
+437. The planner now rolls unchecked grocery list items into the next shop.
+Perishable items still need manual review.
+
+438. I added holiday-aware workday estimates to the milestone board.
+Vendor calendars can differ from your team’s.
+
+439. The office equipment roster now marks items out on loan before showing availability.
+Items borrowed outside the roster need a manual update.
+
+440. You can set separate quiet hours for the on-call reminder and the team digest.
+Urgent alerts follow the override policy you configure.
+
+441. The local notes app now links passages without opening a second copy of the note.
+Links created before an import were tested on the starter notebook.
+
+442. The coaching journal tracks progress by client-selected goal rather than session count.
+Export only records you are authorized to share.
+
+443. I finished the multi-day travel expense form with a daily exchange rate field.
+Use the rates your reimbursing organization specifies.
+
+444. The classroom volunteer portal can bring next month’s open slots into an email draft.
+Check dates and recipient list before sending it.
+
+445. The editorial board can carry a story across an issue change without losing feedback.
+Scheduled publication still needs editor confirmation.
+
+446. The expense calendar highlights subscriptions due before payday.
+Vendors can change billing dates without updating this calendar.
+
+447. I added a separate checklist for documents that expire during a trip.
+Confirm current entry and passport requirements from official sources.
+
+448. The meal prep cards now scale cooking quantities independently of shopping pack sizes.
+Cooking times may still need adjustment for large batches.
+
+449. The household inventory can attach one warranty to several units of the same appliance.
+Confirm transfer rules before registering a second owner.
+
+450. The survey exporter keeps free-text responses in a separate tab.
+Review the comments for identifying details before sharing.
+
+
+HOBBIES AND COMMUNITY
+
+451. The observatory booking page now reserves calibration time alongside observations.
+Weather and instrument availability can still cancel a session.
+
+452. I finished the sewing pattern nesting preview with grainline markers.
+Check printed scale and seam allowance before cutting.
+
+453. The model train controller shows which blocks are occupied during switching.
+Confirm occupancy on the physical layout before moving a train.
+
+454. The hiking club roster is ready for trip leaders to record turnaround times.
+The tool only records reported times and is no substitute for headcounts.
+
+455. The coffee tasting app masks origin labels until scores are submitted.
+Anyone preparing the samples can still know their identities.
+
+456. The chess club results page supports games adjourned to another day.
+Confirm official standings with the tournament director.
+
+457. I added a half-millimeter grid to the fountain pen nib sketch tool.
+Screen dimensions depend on display settings.
+
+458. The tabletop campaign journal can redact secret encounters from the player handout.
+Preview the player version after editing shared notes.
+
+459. The drone photography planner now groups image coverage by planned pass.
+Check airspace, weather and applicable rules before flight.
+
+460. The skateboard spot journal supports separate notes for approaches and landings.
+Recorded conditions may have changed.
+
+461. The puzzle hunt organizer lets teams request hints without revealing the solution.
+I ran the flow against the sample puzzles.
+
+462. The sweater sizing worksheet now compares finished dimensions at different gauges.
+Knit and wash a swatch with your chosen yarn.
+
+463. I finished the board game organizer’s turn timer with a pause for rule checks.
+Player-specific timing rules need a house decision.
+
+464. The bread journal overlays dough temperature and rise observations.
+Fermentation timing will vary with your ingredients and room conditions.
+
+465. I added winding reminders for watches in active rotation.
+Follow the manufacturer’s guidance for each movement.
+
+466. The kayak outfitting worksheet now compares seat positions across saved setups.
+Demo the setup in safe conditions before taking it on a longer trip.
+
+467. The tabletop terrain catalog labels pieces by footprint and storage bin.
+Scale measurements are estimates until you measure the physical pieces.
+
+468. The embroidery sampler tool now counts repeated motifs in a border.
+Check alignment before transferring the pattern.
+
+469. The charity run check-in view groups registered runners by start wave.
+Verify on-site counts before sending off the wave.
+
+470. The ceramics order tracker prints batch slips with glaze and clay body.
+Match each slip to the actual kiln load before firing.
+
+471. The bowling league recorder handles a substitute without replacing the regular’s history.
+Handicap treatment still follows league rules.
+
+472. I added lap timestamps to the swimming practice journal.
+Manual start times affect pace estimates.
+
+473. The hiking badge designer now previews thread colors against the backing.
+Thread can look different under natural light.
+
+474. The home theater setup tool saves speaker distances by seating position.
+Listen and recalibrate at the actual seats.
+
+475. The cycling maintenance notebook distinguishes estimated wear from measured wear.
+Inspect components before deciding to replace or keep them.
+
+476. The jigsaw exchange can record box condition and count missing pieces.
+Descriptions are supplied by members.
+
+477. I finished the stargazing log’s time-zone conversion for observations after midnight.
+Check daylight-saving treatment in imported logs.
+
+478. The fishing catch journal now stores release status with the location note.
+Published location accuracy depends on your privacy setting.
+
+479. The crafting room inventory can identify bins with enough matching material for a pattern.
+Verify dye lots before using the stock together.
+
+480. The record cleaning tracker schedules repeat checks by pressing rather than album.
+Visual inspection remains necessary for damage.
+
+481. The wine cellar organizer flags bottles planned for a specific dinner.
+Storage history and bottle condition can affect readiness.
+
+482. I added venue-specific sound limits to the rehearsal planner.
+Confirm the current limit with the venue manager.
+
+483. Your family tree chart can now show conflicting dates side by side.
+The chart preserves disagreements until you resolve them with sources.
+
+484. The flower arranging worksheet groups stems by height and vessel.
+Use your actual stems to check the fit.
+
+485. The costume fitting app now compares in-progress changes with the original measurements.
+Final fit still needs an in-person check.
+
+486. The bird call study tool trims recordings into repeatable practice clips.
+Have species labels checked if you plan to publish the set.
+
+487. I finished the modular synth patch notebook. It remembers cable routes from your drawing.
+The saved patch will need adjustment if modules are swapped.
+
+488. The geocache maintenance journal now sorts by expected battery replacement date.
+Check access permissions before heading to a site.
+
+489. The crafting swap app can designate a public pickup window for claimed materials.
+Wait for the organizer’s confirmation before traveling.
+
+490. The ukulele practice tracker lets you mark chord changes that need another repetition.
+Recording playback quality depends on your microphone.
+
+491. The sailing log can mark events against a saved tide table.
+Verify current navigation information before departure.
+
+492. The telescope eyepiece tool displays approximate fields of view over a star chart.
+Actual framing varies with the optical setup.
+
+493. The maker-space scrap catalog adds a photo and material estimate to each offcut.
+Unknown stock should be identified before machining.
+
+494. The woodworking layout planner draws board defects where you mark them.
+Inspect both faces before deciding on a cut.
+
+495. The fountain pen ink log now compares the same ink across paper types.
+Scanned colors depend on lighting and calibration.
+
+496. The tabletop scorekeeper allows one correction per player before finalizing a round.
+It was tested with the supplied scoring rules.
+
+497. The barista recipe tracker saves yield and extraction time by grinder setting.
+Grinder settings are specific to the machine and burrs.
+
+498. The leathercraft template exporter adds an optional stitching guide to printable patterns.
+Print without scaling and verify the reference square.
+
+499. The outdoor projection planner previews sightlines from each row.
+Test brightness after sunset at the actual venue.
+
+500. The community orchestra library now flags sets with a missing part before checkout.
+Librarians should confirm the count against the printed set.
+
+501. The neighborhood repair fair tracker links a diagnosis to the owner’s pickup ticket.
+Repair status reflects volunteer reports and does not certify an item as safe to use.
